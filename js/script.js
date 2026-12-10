@@ -9,7 +9,7 @@ const questionario = [
     "Você tem alguma ocupação no local do ocorrido?",
     "Você era amigo da vítima?",
     "Você é pai da vítima?",
-    "Você se dava bem com a vítima?",
+    "Você já cometeu um crime?",
     "Você já teve algum desentendimento ou briga com a vítima?",
     "Você tem problemas de autocontrole?"
 ];
